@@ -4,6 +4,8 @@
 
 Catchuccino is a coffee-themed arcade game created by BigAl25 for [Jame Gam #29](https://itch.io/jam/jame-gam-29/rate/2135719). Slide the grinder to catch falling Arabica, Robusta, and Liberica beans. Match the recipe exactly to brew a coffee and earn a point. Catch one bean too many and the run ends.
 
+Jame Gam #29: **#2 in Graphics** and **#11 overall**. The jam had 121 entries; this result is based on 8 ratings. [Results](https://itch.io/jam/jame-gam-29/rate/2135719)
+
 [Catchuccino on itch.io](https://bigal25.itch.io/catchuccino)
 
 ## Run from source
