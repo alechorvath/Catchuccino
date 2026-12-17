@@ -1,8 +1,12 @@
 # Catchuccino
 
-Catchuccino is a coffee-themed arcade game. Slide the grinder to catch falling Arabica, Robusta, and Liberica beans. Match the recipe exactly to brew a coffee and earn a point. Catch one bean too many and the run ends.
+![Catchuccino cover art with a pixel-art grinder, falling bean, and cup of coffee](docs/images/catchuccino-cover.png)
 
-## Run locally
+Catchuccino is a coffee-themed arcade game created by BigAl25 for [Jame Gam #29](https://itch.io/jam/jame-gam-29/rate/2135719). Slide the grinder to catch falling Arabica, Robusta, and Liberica beans. Match the recipe exactly to brew a coffee and earn a point. Catch one bean too many and the run ends.
+
+[Catchuccino on itch.io](https://bigal25.itch.io/catchuccino)
+
+## Run from source
 
 Run these commands with Python 3 from the repository root.
 
@@ -11,7 +15,11 @@ python3 -m pip install -r requirements.txt
 python3 main.py
 ```
 
+## Controls
+
 Press **Space** to start or restart. Move the **mouse** left and right to position the grinder.
+
+![Catchuccino gameplay showing the grinder catching beans beneath the recipe counters](docs/images/catchuccino-gameplay.gif)
 
 ## Source layout
 
